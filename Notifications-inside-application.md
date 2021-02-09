@@ -1,5 +1,15 @@
 # Introduction
-This page describes new features to integrate notifications for users inside edu-sharing for several actions (including, but not limited to: invitations, comments, workflow assignings)
+Story:  User would like to be informed what's going on if (what/when) something happens, **e.g.** their materials are commented on
+
+Idea/Concept: 
+  build notification system: display, mark as eg. as 🔔 + info how many notifications :1234:
+
+  Users should be able to access their own information directly.
+
+  _Note: In search-area overview is already displayed if a material is a comment on (no personal list for comments available)_
+
+- First-step: handle the comment, identify where to implement a hook.
+- Future-idea: notification via email.
 
 # UX Mockups
 (Please add Screen mockups here)
