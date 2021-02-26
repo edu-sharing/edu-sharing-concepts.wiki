@@ -19,3 +19,6 @@ Idea/Concept:
 - Prepare concept for allowing notifications to be broadcasted to other channels (e-mail, push notifications, ...)
 - Notifications must be available via defined interfaces (api's) for other applications to reuse them
 
+
+# Current Concepts/Idea
+![](https://github.com/edu-sharing/edu-sharing-concepts/blob/main/Architecture%20Notification%20System.png?raw=true)
