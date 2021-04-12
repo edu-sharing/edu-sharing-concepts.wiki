@@ -15,6 +15,9 @@ Idea/Concept:
 (Please add Screen mockups here)
 
 # Technical Implementation
+ 
+ The link of Te [Technical Documentation](https://github.com/edu-sharing/edu-sharing-concepts/wiki/Technical-Documentation-%22Edu-sharing%22-notifications)
+
 ## Requirements
 - Prepare concept for allowing notifications to be broadcasted to other channels (e-mail, push notifications, ...)
 - Notifications must be available via defined interfaces (api's) for other applications to reuse them
